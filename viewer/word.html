@@ -6,13 +6,6 @@
 	<link rel="stylesheet" href="word-styles.css">
 </head>
 <body>
-	<!-- 顶部工具栏 -->
-	<div id="toolbar" style="position: fixed; top: 10px; right: 10px; z-index: 1000;">
-		<button id="editBtn" style="padding: 8px 16px; background: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; display: none;">
-			✏️ 编辑文档
-		</button>
-	</div>
-
 	<div id="viewer-container">
 		<div id="loading">正在加载文档...</div>
 		<div id="content"></div>
@@ -99,17 +92,6 @@
 				// 应用主题
 				if (theme === 'dark') {
 					document.body.classList.add('dark-theme');
-				}
-
-				// 显示编辑按钮（仅对.docx文件）
-				if (isDocx) {
-					const editBtn = document.getElementById('editBtn');
-					editBtn.style.display = 'block';
-					editBtn.addEventListener('click', function() {
-						// 打开编辑器页面
-						const editorUrl = 'word-editor.html?path=' + encodeURIComponent(filePath);
-						window.location.href = editorUrl;
-					});
 				}
 
 			} catch (err) {
