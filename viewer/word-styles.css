@@ -1,0 +1,211 @@
+/* Word文档查看器样式表 */
+
+/* 基础样式 */
+html, body {
+    margin: 0;
+    padding: 0;
+    background: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#viewer-container {
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#loading {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #666;
+}
+
+/* docx-preview容器样式 */
+.docx-preview-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+}
+
+/* 移除docx-preview库生成的所有阴影效果 */
+.docx-preview-container *,
+.docx-preview-container section,
+.docx-preview-container article,
+.docx-preview-container .docx,
+.docx-preview-container .docx-wrapper {
+    box-shadow: none !important;
+}
+
+/* 文档内容容器 */
+#content {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    min-height: 800px;
+}
+
+/* DOC格式降级提示 */
+.doc-notice {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    color: #856404;
+    font-size: 14px;
+}
+
+/* 段落样式 */
+#content p {
+    margin: 0 0 12px 0;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* 标题样式 */
+#content h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px 0 10px 0;
+    color: #2c3e50;
+}
+
+#content h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 18px 0 8px 0;
+    color: #34495e;
+}
+
+#content h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 16px 0 6px 0;
+    color: #7f8c8d;
+}
+
+/* 列表样式 */
+#content ul, #content ol {
+    margin: 10px 0;
+    padding-left: 40px;
+}
+
+#content li {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+/* 表格样式 */
+#content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+
+#content td, #content th {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+#content th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+#content tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* 图片样式 */
+#content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+/* 代码样式 */
+#content code {
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+}
+
+#content pre {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+/* 引用样式 */
+#content blockquote {
+    border-left: 4px solid #3498db;
+    padding-left: 20px;
+    margin: 15px 0;
+    color: #555;
+    font-style: italic;
+}
+
+/* 链接样式 */
+#content a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+#content a:hover {
+    text-decoration: underline;
+}
+
+/* 强调样式 */
+#content strong {
+    font-weight: bold;
+}
+
+#content em {
+    font-style: italic;
+}
+
+/* 深色主题 */
+body.dark-theme {
+    background: #1e1e1e;
+}
+
+body.dark-theme #content {
+    background: #2d2d2d;
+    color: #e0e0e0;
+}
+
+body.dark-theme #content h1,
+body.dark-theme #content h2,
+body.dark-theme #content h3 {
+    color: #e0e0e0;
+}
+
+body.dark-theme #content table td,
+body.dark-theme #content table th {
+    border-color: #444;
+}
+
+body.dark-theme #content th {
+    background-color: #3a3a3a;
+}
+
+body.dark-theme #content tr:nth-child(even) {
+    background-color: #333;
+}
+
+body.dark-theme #content code,
+body.dark-theme #content pre {
+    background: #3a3a3a;
+    color: #e0e0e0;
+}
+
+body.dark-theme .doc-notice {
+    background: #3a3a2d;
+    border-color: #6c5d00;
+    color: #ffc107;
+}
